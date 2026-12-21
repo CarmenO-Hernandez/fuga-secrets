@@ -10,6 +10,6 @@ jobs:
     steps:
       - name: Tal cual
         run: |
-	  echo "Secreto: $SECRETO"
+          echo "Secreto: $SECRETO"
       - name: Transformado
-	run: echo "$SECRETO" | sed 's/./& /g'
+        run: echo "$SECRETO" | sed 's/./& /g'
